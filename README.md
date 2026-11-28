@@ -2,7 +2,7 @@
 
 Explorador, en el navegador, de los Diarios de Sesiones de las Cortes de la Segunda República Española (1931–1945), a partir del conjunto de datos *Luz y Taquígrafos* publicado en Harvard Dataverse. Es la versión web de 2REP Standalone.
 
-**Abrir la web: https://rodrodr.github.io/luz_explorer/**
+**Abrir la web: https://luz-explora.parlaibero.es/**
 
 ## Cómo se usa
 
