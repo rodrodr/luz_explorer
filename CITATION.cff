@@ -1,0 +1,45 @@
+# Cita del SOFTWARE (el explorador). Para los DATOS se cita Luz y Taquígrafos con su DOI (véase CITA.md).
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it as below. If you use the data, cite the
+  Luz y Taquígrafos dataset (Harvard Dataverse) with its DOI as well.
+type: software
+title: "Luz y Taquígrafos Explorer: a browser application for the plenary debates of the Spanish Second Republic"
+abstract: >-
+  A self-contained web application that downloads the Luz y Taquígrafos corpus (plenary debates of the
+  Spanish Congress of Deputies, 1931-1939 and 1945, Harvard Dataverse), checks its fingerprint and opens it
+  as a full-text database in the browser (SQLite compiled to WebAssembly) to search, read and analyse the
+  debates. It works offline after the first visit, and nothing leaves the user's computer.
+authors:
+  - family-names: Rodrigues-Silveira
+    given-names: Rodrigo
+    affiliation: "Instituto de Iberoamérica, Universidad de Salamanca"
+    orcid: "https://orcid.org/0000-0002-6912-7689"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/rodrodr/luz_explorer"
+url: "https://luz-explora.parlaibero.es/"
+keywords:
+  - parliamentary debates
+  - Spanish Second Republic
+  - Segunda República
+  - full-text search
+  - WebAssembly
+references:
+  - type: data
+    title: "Luz y Taquígrafos: Parliamentary Debates in the Second Spanish Republic, 1931–1945"
+    authors:
+      - family-names: Rodrigues-Silveira
+        given-names: Rodrigo
+      - family-names: García-Díez
+        given-names: Fátima
+      - family-names: Llamazares
+        given-names: Iván
+      - family-names: Martínez-Barahona
+        given-names: Elena
+      - family-names: Barreto Martín
+        given-names: Eduardo
+    doi: "10.7910/DVN/THQCMI"
+    publisher:
+      name: Harvard Dataverse
