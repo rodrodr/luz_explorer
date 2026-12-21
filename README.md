@@ -43,9 +43,10 @@ La web ya construida y los datos que la acompañan:
 - `index.html`: la aplicación completa en un único archivo, con el motor SQLite en WebAssembly.
 - `datos/`: la base del corpus, comprimida y partida en tres (ningún archivo pasa de los 100 MB que admite GitHub). La página las encadena, las descomprime y comprueba su SHA-256 antes de abrirlas.
 - `sw.js` y `manifest.webmanifest`: permiten usarla sin conexión tras la primera visita.
-- `CITA.md` y `LICENCIAS.md`.
+- `CITA.md`, `LICENSE` y `LICENCIAS.md`.
 
 ## Licencias
 
+- Código de la aplicación: MIT (véase [LICENSE](LICENSE)).
 - Datos: CC BY 4.0.
 - Componentes de terceros (SQLite, Emscripten y las fuentes EB Garamond, GFS Didot y DejaVu): véase [LICENCIAS.md](LICENCIAS.md).
